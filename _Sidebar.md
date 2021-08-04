@@ -1,4 +1,0 @@
-# CellHarmony
-# CellRanger
-# AltAnalyze
-# OncoSplice
